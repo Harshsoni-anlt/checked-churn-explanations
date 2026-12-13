@@ -1,0 +1,133 @@
+{
+ "agree": 39,
+ "n": 40,
+ "by_stratum": {
+  "lfm3_1.7b-qad-q4_0": {
+   "reader_flags_checker_clean (checker missed)": {
+    "k": 1,
+    "n": 10,
+    "rate": 0.1,
+    "lo": 0.017876212896073995,
+    "hi": 0.4041500295247722
+   },
+   "reader_clears_checker_flag (false alarm)": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.2775328030260577
+   }
+  },
+  "qwen3_4b-instruct": {
+   "reader_flags_checker_clean (checker missed)": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.2775328030260577
+   },
+   "reader_clears_checker_flag (false alarm)": {
+    "k": 0,
+    "n": 10,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.2775328030260577
+   }
+  },
+  "both": {
+   "reader_flags_checker_clean (checker missed)": {
+    "k": 1,
+    "n": 20,
+    "rate": 0.05,
+    "lo": 0.008881448702335523,
+    "hi": 0.23613119546428119
+   },
+   "reader_clears_checker_flag (false alarm)": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.16112516018512965
+   }
+  }
+ },
+ "action_errors_also_flagged_in_text_post_hoc": {
+  "lfm3_1.7b-qad-q4_0": "8/8",
+  "qwen3_4b-instruct": "0/6"
+ },
+ "post_hoc_fields": [
+  "by_stratum",
+  "fields_on_both_flagged",
+  "action_errors_also_flagged_in_text_post_hoc"
+ ],
+ "fields_on_both_flagged": {
+  "same": [
+   "A02",
+   "A03",
+   "A05",
+   "A07",
+   "A09",
+   "A10",
+   "A13",
+   "A16",
+   "A29",
+   "A34",
+   "A39",
+   "A40"
+  ],
+  "reader_adds": {
+   "explanation": [
+    "A06",
+    "A15",
+    "A18",
+    "A22",
+    "A23",
+    "A24",
+    "A28",
+    "A35"
+   ]
+  },
+  "checker_adds": {}
+ },
+ "by_model": {
+  "lfm3_1.7b-qad-q4_0": {
+   "both_flag": 10,
+   "both_clean": 9,
+   "checker_only": 0,
+   "reader_only": 1
+  },
+  "qwen3_4b-instruct": {
+   "both_flag": 10,
+   "both_clean": 10,
+   "checker_only": 0,
+   "reader_only": 0
+  }
+ },
+ "reader_unsure": [
+  "A01",
+  "A21"
+ ],
+ "misses": {
+  "checker_only": [],
+  "reader_only": [
+   {
+    "id": "A11",
+    "model": "lfm3_1.7b-qad-q4_0",
+    "customer": 531,
+    "checker": [],
+    "checker_other": [
+     "cf_flat",
+     "cf_flat"
+    ],
+    "reader_wrong": [
+     {
+      "field": "explanation",
+      "claim": "The second-highest lowering driver is Frequency of use at 233",
+      "why": "Frequency of use is rank 1: the top feature overall and the highest-ranked of the two lowering features, not the second-highest."
+     }
+    ],
+    "reader_unsure": ""
+   }
+  ]
+ }
+}

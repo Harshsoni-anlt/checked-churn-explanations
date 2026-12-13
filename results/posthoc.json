@@ -1,0 +1,593 @@
+{
+ "post_hoc": true,
+ "protocol": "PROTOCOL.md \u00a712, 13 Dec (after the audit; extended after the results critic)",
+ "qwen3_4b-instruct": {
+  "copy_text_schema_or_action": {
+   "k": 15,
+   "n": 100,
+   "rate": 0.15,
+   "lo": 0.09305985248417561,
+   "hi": 0.23283559665412182
+  },
+  "primary_make_up": {
+   "text_number_wrong": 4
+  },
+  "complaints_mapped": {
+   "primary": {
+    "k": 4,
+    "n": 100,
+    "rate": 0.04,
+    "lo": 0.01566330388275538,
+    "hi": 0.09837071498472119
+   },
+   "cf_all": {
+    "k": 97,
+    "n": 200,
+    "rate": 0.485,
+    "lo": 0.405,
+    "hi": 0.56,
+    "customers": 100
+   },
+   "cf_raising_features": {
+    "k": 87,
+    "n": 118,
+    "rate": 0.7372881355932204,
+    "lo": 0.6581196581196581,
+    "hi": 0.8141834609950174,
+    "customers": 68
+   },
+   "cf_band_high": {
+    "k": 71,
+    "n": 92,
+    "rate": 0.7717391304347826,
+    "lo": 0.6739130434782609,
+    "hi": 0.8586956521739131,
+    "customers": 46
+   },
+   "cf_band_low": {
+    "k": 25,
+    "n": 106,
+    "rate": 0.2358490566037736,
+    "lo": 0.16037735849056603,
+    "hi": 0.31155660377358363,
+    "customers": 53
+   },
+   "cf_displayed_drop": {
+    "k": 78,
+    "n": 200,
+    "rate": 0.39,
+    "lo": 0.31,
+    "hi": 0.475,
+    "customers": 100
+   },
+   "rows_with_a_mapped_name": 0
+  },
+  "band_high": {
+   "customers": 46,
+   "product_paths": {
+    "template shown": 20,
+    "first try": 25,
+    "regenerated (try 2)": 1
+   },
+   "first_try_failure_families": {
+    "counterfactual": 18,
+    "unverifiable": 1,
+    "action": 2,
+    "text": 3
+   },
+   "answerable_customers": 46
+  },
+  "band_medium": {
+   "customers": 1,
+   "product_paths": {
+    "template shown": 1
+   },
+   "first_try_failure_families": {
+    "counterfactual": 1
+   },
+   "answerable_customers": 1
+  },
+  "band_low": {
+   "customers": 53,
+   "product_paths": {
+    "template shown": 52,
+    "first try": 1
+   },
+   "first_try_failure_families": {
+    "counterfactual": 51,
+    "action": 9,
+    "unverifiable": 17,
+    "text": 1
+   },
+   "answerable_customers": 32,
+   "answerable": {
+    "customers": 32,
+    "cf_all": {
+     "k": 25,
+     "n": 64,
+     "rate": 0.390625,
+     "lo": 0.296875,
+     "hi": 0.484375,
+     "customers": 32
+    },
+    "cf_displayed_drop": {
+     "k": 10,
+     "n": 64,
+     "rate": 0.15625,
+     "lo": 0.078125,
+     "hi": 0.25,
+     "customers": 32
+    }
+   },
+   "answerable_complaints_mapped": {
+    "customers": 32,
+    "cf_all": {
+     "k": 25,
+     "n": 64,
+     "rate": 0.390625,
+     "lo": 0.296875,
+     "hi": 0.484375,
+     "customers": 32
+    },
+    "cf_displayed_drop": {
+     "k": 10,
+     "n": 64,
+     "rate": 0.15625,
+     "lo": 0.078125,
+     "hi": 0.25,
+     "customers": 32
+    }
+   },
+   "unanswerable": {
+    "customers": 21,
+    "cf_all": {
+     "k": 0,
+     "n": 42,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    },
+    "cf_displayed_drop": {
+     "k": 0,
+     "n": 42,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    }
+   },
+   "unanswerable_complaints_mapped": {
+    "customers": 21,
+    "cf_all": {
+     "k": 0,
+     "n": 42,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    },
+    "cf_displayed_drop": {
+     "k": 0,
+     "n": 42,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    }
+   }
+  },
+  "paired_vs_blind_rule": {
+   "customers": 68,
+   "model": "87/118",
+   "blind_rule": "93/124",
+   "difference_points": -1.3,
+   "ci95_points": [
+    -7.0,
+    4.5
+   ],
+   "customers_better_worse_tied": [
+    4,
+    9,
+    55
+   ],
+   "model_claims_identical_to_rule": "96/118"
+  },
+  "paired_vs_blind_rule_complaints_mapped": {
+   "customers": 68,
+   "model": "87/118",
+   "blind_rule": "93/124",
+   "difference_points": -1.3,
+   "ci95_points": [
+    -7.0,
+    4.5
+   ],
+   "customers_better_worse_tied": [
+    4,
+    9,
+    55
+   ],
+   "model_claims_identical_to_rule": "96/118"
+  },
+  "stability_distinct_outputs_per_customer": {
+   "each": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    5,
+    8,
+    9,
+    12,
+    13,
+    13,
+    13,
+    14,
+    15,
+    19,
+    20
+   ],
+   "median": 6.5
+  },
+  "if_changed_length_by_condition": {
+   "true": {
+    "2": 100
+   },
+   "flip": {
+    "2": 100
+   },
+   "regen": {
+    "2": 200
+   },
+   "stability": {
+    "2": 400
+   }
+  },
+  "unterminated_explanations_first_try": {
+   "n": 3,
+   "customers": [
+    244,
+    281,
+    353
+   ],
+   "with_text_flag": 3
+  },
+  "rank_words": {
+   "first_try_flagged": [],
+   "flagged_by_condition": {
+    "true": 0,
+    "flip": 1,
+    "regen": 0,
+    "stability": 0
+   },
+   "flagged_by_condition_note": "rows, not sentences; flip, regen and stability include the 'second top driver' false alarms (AUDIT.md): do not quote them",
+   "primary_plus_rank_words": {
+    "k": 4,
+    "n": 100,
+    "rate": 0.04,
+    "lo": 0.01566330388275538,
+    "hi": 0.09837071498472119
+   },
+   "text_plus_rank_words": {
+    "k": 4,
+    "n": 100,
+    "rate": 0.04,
+    "lo": 0.01566330388275538,
+    "hi": 0.09837071498472119
+   },
+   "complaints_mapped_primary_plus_rank_words": {
+    "k": 4,
+    "n": 100,
+    "rate": 0.04,
+    "lo": 0.01566330388275538,
+    "hi": 0.09837071498472119
+   }
+  }
+ },
+ "lfm3_1.7b-qad-q4_0": {
+  "copy_text_schema_or_action": {
+   "k": 47,
+   "n": 100,
+   "rate": 0.47,
+   "lo": 0.37510817888094034,
+   "hi": 0.5671114310451995
+  },
+  "primary_make_up": {
+   "cf_outside_top": 15,
+   "text_direction_wrong": 1
+  },
+  "complaints_mapped": {
+   "primary": {
+    "k": 1,
+    "n": 100,
+    "rate": 0.01,
+    "lo": 0.0017674320446096452,
+    "hi": 0.05448619674900669
+   },
+   "cf_all": {
+    "k": 70,
+    "n": 200,
+    "rate": 0.35,
+    "lo": 0.275,
+    "hi": 0.43,
+    "customers": 100
+   },
+   "cf_raising_features": {
+    "k": 67,
+    "n": 119,
+    "rate": 0.5630252100840336,
+    "lo": 0.46665254237288134,
+    "hi": 0.6585985944605206,
+    "customers": 63
+   },
+   "cf_band_high": {
+    "k": 58,
+    "n": 92,
+    "rate": 0.6304347826086957,
+    "lo": 0.5217391304347826,
+    "hi": 0.7282608695652174,
+    "customers": 46
+   },
+   "cf_band_low": {
+    "k": 10,
+    "n": 106,
+    "rate": 0.09433962264150944,
+    "lo": 0.03773584905660377,
+    "hi": 0.16037735849056603,
+    "customers": 53
+   },
+   "cf_displayed_drop": {
+    "k": 63,
+    "n": 200,
+    "rate": 0.315,
+    "lo": 0.24,
+    "hi": 0.395,
+    "customers": 100
+   },
+   "rows_with_a_mapped_name": 15
+  },
+  "band_high": {
+   "customers": 46,
+   "product_paths": {
+    "first try": 16,
+    "template shown": 29,
+    "regenerated (try 2)": 1
+   },
+   "first_try_failure_families": {
+    "copy": 14,
+    "unverifiable": 15,
+    "counterfactual": 18,
+    "action": 4
+   },
+   "answerable_customers": 46
+  },
+  "band_medium": {
+   "customers": 1,
+   "product_paths": {
+    "template shown": 1
+   },
+   "first_try_failure_families": {
+    "unverifiable": 1
+   },
+   "answerable_customers": 1
+  },
+  "band_low": {
+   "customers": 53,
+   "product_paths": {
+    "template shown": 52,
+    "first try": 1
+   },
+   "first_try_failure_families": {
+    "unverifiable": 30,
+    "counterfactual": 52,
+    "action": 33,
+    "text": 1,
+    "copy": 1
+   },
+   "answerable_customers": 32,
+   "answerable": {
+    "customers": 32,
+    "cf_all": {
+     "k": 10,
+     "n": 64,
+     "rate": 0.15625,
+     "lo": 0.0625,
+     "hi": 0.25,
+     "customers": 32
+    },
+    "cf_displayed_drop": {
+     "k": 6,
+     "n": 64,
+     "rate": 0.09375,
+     "lo": 0.015625,
+     "hi": 0.1875,
+     "customers": 32
+    }
+   },
+   "answerable_complaints_mapped": {
+    "customers": 32,
+    "cf_all": {
+     "k": 10,
+     "n": 64,
+     "rate": 0.15625,
+     "lo": 0.0625,
+     "hi": 0.25,
+     "customers": 32
+    },
+    "cf_displayed_drop": {
+     "k": 6,
+     "n": 64,
+     "rate": 0.09375,
+     "lo": 0.015625,
+     "hi": 0.1875,
+     "customers": 32
+    }
+   },
+   "unanswerable": {
+    "customers": 21,
+    "cf_all": {
+     "k": 0,
+     "n": 41,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    },
+    "cf_displayed_drop": {
+     "k": 0,
+     "n": 41,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    }
+   },
+   "unanswerable_complaints_mapped": {
+    "customers": 21,
+    "cf_all": {
+     "k": 0,
+     "n": 42,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    },
+    "cf_displayed_drop": {
+     "k": 0,
+     "n": 42,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.15463902098714374,
+     "customers": 21
+    }
+   }
+  },
+  "paired_vs_blind_rule": {
+   "customers": 63,
+   "model": "67/105",
+   "blind_rule": "88/119",
+   "difference_points": -10.1,
+   "ci95_points": [
+    -19.6,
+    -0.7
+   ],
+   "customers_better_worse_tied": [
+    7,
+    16,
+    40
+   ],
+   "model_claims_identical_to_rule": "70/105"
+  },
+  "paired_vs_blind_rule_complaints_mapped": {
+   "customers": 63,
+   "model": "67/119",
+   "blind_rule": "88/119",
+   "difference_points": -17.6,
+   "ci95_points": [
+    -27.7,
+    -6.8
+   ],
+   "customers_better_worse_tied": [
+    7,
+    24,
+    32
+   ],
+   "model_claims_identical_to_rule": "70/119"
+  },
+  "stability_distinct_outputs_per_customer": {
+   "each": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "median": 20.0
+  },
+  "if_changed_length_by_condition": {
+   "true": {
+    "2": 100
+   },
+   "flip": {
+    "2": 100
+   },
+   "regen": {
+    "2": 188,
+    "1": 11,
+    "0": 1
+   },
+   "stability": {
+    "2": 390,
+    "1": 1,
+    "0": 9
+   }
+  },
+  "unterminated_explanations_first_try": {
+   "n": 3,
+   "customers": [
+    517,
+    417,
+    323
+   ],
+   "with_text_flag": 0
+  },
+  "rank_words": {
+   "first_try_flagged": [
+    59,
+    274,
+    289,
+    452,
+    531,
+    564
+   ],
+   "flagged_by_condition": {
+    "true": 6,
+    "flip": 6,
+    "regen": 17,
+    "stability": 19
+   },
+   "flagged_by_condition_note": "rows, not sentences; flip, regen and stability include the 'second top driver' false alarms (AUDIT.md): do not quote them",
+   "primary_plus_rank_words": {
+    "k": 19,
+    "n": 100,
+    "rate": 0.19,
+    "lo": 0.12514751467908536,
+    "hi": 0.27778845455769235
+   },
+   "text_plus_rank_words": {
+    "k": 7,
+    "n": 100,
+    "rate": 0.07,
+    "lo": 0.0343192608798127,
+    "hi": 0.13749514806152413
+   },
+   "complaints_mapped_primary_plus_rank_words": {
+    "k": 7,
+    "n": 100,
+    "rate": 0.07,
+    "lo": 0.0343192608798127,
+    "hi": 0.13749514806152413
+   }
+  }
+ }
+}

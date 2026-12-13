@@ -1,0 +1,34 @@
+2026-12-13 18:27:12 deadline 2026-12-13T22:30
+2026-12-13 18:27:12 start qwen3:4b-instruct true
+deadline 2026-12-13 22:30
+qwen3:4b-instruct true: 100 calls to make, 0 already done
+qwen3:4b-instruct true: 100 calls -> results/calls/qwen3_4b-instruct__true.jsonl
+2026-12-13 18:36:30 start lfm3:1.7b-qad-q4_0 true
+deadline 2026-12-13 22:30
+lfm3:1.7b-qad-q4_0 true: 100 calls to make, 0 already done
+lfm3:1.7b-qad-q4_0 true: 100 calls -> results/calls/lfm3_1.7b-qad-q4_0__true.jsonl
+2026-12-13 18:41:04 start qwen3:4b-instruct flip
+deadline 2026-12-13 22:30
+qwen3:4b-instruct flip: 100 calls to make, 0 already done
+qwen3:4b-instruct flip: 100 calls -> results/calls/qwen3_4b-instruct__flip.jsonl
+2026-12-13 18:50:10 start lfm3:1.7b-qad-q4_0 flip
+deadline 2026-12-13 22:30
+lfm3:1.7b-qad-q4_0 flip: 100 calls to make, 0 already done
+lfm3:1.7b-qad-q4_0 flip: 100 calls -> results/calls/lfm3_1.7b-qad-q4_0__flip.jsonl
+2026-12-13 18:54:39 start qwen3:4b-instruct regen
+deadline 2026-12-13 22:30
+qwen3:4b-instruct regen: 200 calls to make, 0 already done
+qwen3:4b-instruct regen: 200 calls -> results/calls/qwen3_4b-instruct__regen.jsonl
+2026-12-13 19:11:32 start lfm3:1.7b-qad-q4_0 regen
+deadline 2026-12-13 22:30
+lfm3:1.7b-qad-q4_0 regen: 200 calls to make, 0 already done
+lfm3:1.7b-qad-q4_0 regen: 200 calls -> results/calls/lfm3_1.7b-qad-q4_0__regen.jsonl
+2026-12-13 19:19:50 start qwen3:4b-instruct stability
+deadline 2026-12-13 22:30
+qwen3:4b-instruct stability: 400 calls to make, 0 already done
+qwen3:4b-instruct stability: 400 calls -> results/calls/qwen3_4b-instruct__stability.jsonl
+2026-12-13 19:52:07 start lfm3:1.7b-qad-q4_0 stability
+deadline 2026-12-13 22:30
+lfm3:1.7b-qad-q4_0 stability: 400 calls to make, 0 already done
+lfm3:1.7b-qad-q4_0 stability: 400 calls -> results/calls/lfm3_1.7b-qad-q4_0__stability.jsonl
+2026-12-13 20:10:27 all conditions done

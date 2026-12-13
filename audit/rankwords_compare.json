@@ -1,0 +1,79 @@
+{
+ "cells": {
+  "flagged/right": 4,
+  "flagged/wrong": 11,
+  "passed/right": 15
+ },
+ "false_alarms": {
+  "k": 4,
+  "n": 15,
+  "rate": 0.26666666666666666,
+  "lo": 0.1089745324961737,
+  "hi": 0.5195043425155202
+ },
+ "misses": {
+  "k": 0,
+  "n": 15,
+  "rate": 0.0,
+  "lo": 0.0,
+  "hi": 0.20388330359648707
+ },
+ "disagreements": [
+  {
+   "id": "R03",
+   "model": "lfm3_1.7b-qad-q4_0",
+   "condition": "regen",
+   "customer": 97,
+   "seed": 102,
+   "stratum": "flagged",
+   "reader": {
+    "id": "R03",
+    "rank_claim": "The second top driver is 'Status'",
+    "verdict": "right",
+    "why": "Status is rank 2. All three features raise risk, so it is also second among the raising ones."
+   }
+  },
+  {
+   "id": "R04",
+   "model": "lfm3_1.7b-qad-q4_0",
+   "condition": "regen",
+   "customer": 121,
+   "seed": 102,
+   "stratum": "flagged",
+   "reader": {
+    "id": "R04",
+    "rank_claim": "The second top driver is 'Status'",
+    "verdict": "right",
+    "why": "Status is rank 2."
+   }
+  },
+  {
+   "id": "R06",
+   "model": "lfm3_1.7b-qad-q4_0",
+   "condition": "regen",
+   "customer": 354,
+   "seed": 102,
+   "stratum": "flagged",
+   "reader": {
+    "id": "R06",
+    "rank_claim": "The second top driver is 'Status'",
+    "verdict": "right",
+    "why": "Status is rank 2."
+   }
+  },
+  {
+   "id": "R12",
+   "model": "lfm3_1.7b-qad-q4_0",
+   "condition": "regen",
+   "customer": 175,
+   "seed": 102,
+   "stratum": "flagged",
+   "reader": {
+    "id": "R12",
+    "rank_claim": "The second top driver is 'Status'",
+    "verdict": "right",
+    "why": "Status is rank 2."
+   }
+  }
+ ]
+}

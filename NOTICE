@@ -1,0 +1,9 @@
+Checked churn explanations
+Copyright 2026 Harsh Soni. Code licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository includes data/iranian_churn.csv, the "Iranian Churn" dataset (2020) from the UCI Machine
+Learning Repository (dataset 563, DOI 10.24432/C5JW3Z), licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The file is unchanged; see data/SOURCE.md.
+
+results/calls/ holds outputs of two language models, which are not included in this repository:
+qwen3:4b-instruct (Qwen, Apache License 2.0) and lfm3:1.7b-qad-q4_0 (LFM Open License v1.0, Liquid AI, Inc.).

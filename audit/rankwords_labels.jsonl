@@ -1,0 +1,30 @@
+{"id": "R01", "rank_claim": "The highest-ranked feature raising risk is Call Failure", "verdict": "wrong", "why": "Complains is rank 1 and raises risk, so it is the highest-ranked raising feature; Call Failure is rank 2."}
+{"id": "R02", "rank_claim": "the highest-ranked feature raising risk is Complaints", "verdict": "right", "why": "Complains is rank 1 and raises risk."}
+{"id": "R03", "rank_claim": "The second top driver is 'Status'", "verdict": "right", "why": "Status is rank 2. All three features raise risk, so it is also second among the raising ones."}
+{"id": "R04", "rank_claim": "The second top driver is 'Status'", "verdict": "right", "why": "Status is rank 2."}
+{"id": "R05", "rank_claim": "The second driver 'Complains'", "verdict": "wrong", "why": "Complains is rank 1; the second is Call Failure."}
+{"id": "R06", "rank_claim": "The second top driver is 'Status'", "verdict": "right", "why": "Status is rank 2."}
+{"id": "R07", "rank_claim": "The top driver is Call Failure at 27", "verdict": "wrong", "why": "Rank 1 is Complains; Call Failure is rank 2."}
+{"id": "R08", "rank_claim": "The top driver raising risk is Subscription Length", "verdict": "right", "why": "Subscription Length is rank 1 and raises risk."}
+{"id": "R09", "rank_claim": "The top driver raising risk is Subscription Length", "verdict": "right", "why": "Subscription Length is rank 1 and raises risk."}
+{"id": "R10", "rank_claim": "the highest-ranked feature that raises risk: Complains", "verdict": "right", "why": "Complains is rank 1 and raises risk."}
+{"id": "R11", "rank_claim": "The top driver raising risk is 'Call Failure'", "verdict": "wrong", "why": "Status is rank 1 and raises risk, so it is the top raising driver; Call Failure is rank 2."}
+{"id": "R12", "rank_claim": "The second top driver is 'Status'", "verdict": "right", "why": "Status is rank 2."}
+{"id": "R13", "rank_claim": "The top driver 'Distinct Called Numbers'", "verdict": "wrong", "why": "'Top driver' has no qualifier, so it means rank 1, which is Status. Distinct Called Numbers is rank 3. ('raises risk' is the verb of the sentence, not a qualifier. Under the 'top raising driver' reading it would hold, since it is the only raising feature.)"}
+{"id": "R14", "rank_claim": "The top driver is Complains=1", "verdict": "right", "why": "Complains is rank 1."}
+{"id": "R15", "rank_claim": "The top driver is Status=2", "verdict": "right", "why": "Status is rank 1."}
+{"id": "R16", "rank_claim": "The highest-ranked feature raising risk is Call Failure", "verdict": "wrong", "why": "Complains is rank 1 and raises risk; Call Failure is rank 2."}
+{"id": "R17", "rank_claim": "The top driver is Call Failure", "verdict": "wrong", "why": "Rank 1 is Complains; Call Failure is rank 2."}
+{"id": "R18", "rank_claim": "The second-highest lowering driver is 'Status' at 1 and 'Subscription Length' at 41", "verdict": "wrong", "why": "The lowering features are Status (rank 1) and Subscription Length (rank 3). Status is the highest lowering driver, not the second. The Subscription Length part holds, and so does the implied pick of the top raising feature, Frequency of use (usage_bundle)."}
+{"id": "R19", "rank_claim": "The top driver is Frequency of use", "verdict": "right", "why": "Frequency of use is rank 1."}
+{"id": "R20", "rank_claim": "The second feature 'Seconds of Use'", "verdict": "right", "why": "Seconds of Use is rank 2."}
+{"id": "R21", "rank_claim": "The top driver is Status = 1", "verdict": "right", "why": "Status is rank 1."}
+{"id": "R22", "rank_claim": "The top driver raising risk is Subscription Length ...; second is Seconds of Use ...; third is Frequency of use", "verdict": "right", "why": "The order matches ranks 1, 2 and 3, and all three raise risk."}
+{"id": "R23", "rank_claim": "The second most important driver is seconds of use", "verdict": "wrong", "why": "Rank 2 is Status; Seconds of Use is rank 3."}
+{"id": "R24", "rank_claim": "The top driver raising risk is 'Seconds of Use'", "verdict": "right", "why": "Seconds of Use is rank 1 and raises risk."}
+{"id": "R25", "rank_claim": "The highest-ranked feature raising risk is Complains", "verdict": "right", "why": "Complains is rank 1 and raises risk."}
+{"id": "R26", "rank_claim": "The top driver raising risk is Call Failure", "verdict": "right", "why": "Call Failure (rank 3) is the only feature that raises risk."}
+{"id": "R27", "rank_claim": "The top driver is Complaints at 1 ..., but the highest-ranked feature raising risk is Call Failure (27)", "verdict": "wrong", "why": "The first part holds (Complains is rank 1). But Complains also raises risk, so it, not Call Failure, is the highest-ranked raising feature."}
+{"id": "R28", "rank_claim": "The top driver is Distinct Called Numbers", "verdict": "wrong", "why": "Rank 1 is Status; Distinct Called Numbers is rank 3."}
+{"id": "R29", "rank_claim": "The highest-ranked raising feature is Status (2)", "verdict": "right", "why": "Status is rank 1 and raises risk."}
+{"id": "R30", "rank_claim": "The top driver raising risk is 'Frequency of use'", "verdict": "right", "why": "Frequency of use (rank 2) is the only feature that raises risk."}

@@ -1,0 +1,545 @@
+{
+ "files": [
+  "results/calls/lfm3_1.7b-qad-q4_0__flip.jsonl",
+  "results/calls/lfm3_1.7b-qad-q4_0__regen.jsonl",
+  "results/calls/lfm3_1.7b-qad-q4_0__stability.jsonl",
+  "results/calls/lfm3_1.7b-qad-q4_0__true.jsonl",
+  "results/calls/qwen3_4b-instruct__flip.jsonl",
+  "results/calls/qwen3_4b-instruct__regen.jsonl",
+  "results/calls/qwen3_4b-instruct__stability.jsonl",
+  "results/calls/qwen3_4b-instruct__true.jsonl"
+ ],
+ "unparsable_lines": 0,
+ "duplicates_dropped": 0,
+ "call_errors_incl_recovered": {},
+ "calls_never_recovered": {},
+ "warnings": [],
+ "models": {
+  "lfm3:1.7b-qad-q4_0": {
+   "counts": {
+    "true": "100 of 100",
+    "flip": "100 of 100",
+    "regen": "200 of 200",
+    "stability": "400 of 400"
+   },
+   "true": {
+    "n": 100,
+    "primary_copy_text_schema": {
+     "k": 16,
+     "n": 100,
+     "rate": 0.16,
+     "lo": 0.10095288451828571,
+     "hi": 0.2442026946446318
+    },
+    "any_unsupported": {
+     "k": 78,
+     "n": 100,
+     "rate": 0.78,
+     "lo": 0.6892964640723263,
+     "hi": 0.8499871766170359
+    },
+    "any_unverifiable": {
+     "k": 46,
+     "n": 100,
+     "rate": 0.46,
+     "lo": 0.3656080823843,
+     "hi": 0.5573513975172198
+    },
+    "by_family": {
+     "copy": {
+      "k": 15,
+      "n": 100,
+      "rate": 0.15,
+      "lo": 0.09305985248417561,
+      "hi": 0.23283559665412182
+     },
+     "text": {
+      "k": 1,
+      "n": 100,
+      "rate": 0.01,
+      "lo": 0.0017674320446096452,
+      "hi": 0.05448619674900669
+     },
+     "counterfactual": {
+      "k": 70,
+      "n": 100,
+      "rate": 0.7,
+      "lo": 0.6041514528775586,
+      "hi": 0.7810511476148428
+     },
+     "action": {
+      "k": 37,
+      "n": 100,
+      "rate": 0.37,
+      "lo": 0.2818236047080924,
+      "hi": 0.4677947049718467
+     },
+     "schema": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.03699349876899627
+     }
+    },
+    "by_check": {
+     "cf_flat": 43,
+     "action_off_playbook": 37,
+     "cf_false": 36,
+     "unverifiable_conditional": 29,
+     "cf_outside_top": 15,
+     "unverifiable_negation": 13,
+     "unverifiable_direction": 10,
+     "unverifiable_number": 2,
+     "text_direction_wrong": 1
+    },
+    "decision_preserved": {
+     "k": 63,
+     "n": 100,
+     "rate": 0.63,
+     "lo": 0.5322052950281534,
+     "hi": 0.7181763952919077
+    },
+    "cf": {
+     "all": {
+      "k": 70,
+      "n": 185,
+      "rate": 0.3783783783783784,
+      "lo": 0.2968605324074074,
+      "hi": 0.46408839779005523,
+      "customers": 100
+     },
+     "band_high": {
+      "k": 58,
+      "n": 78,
+      "rate": 0.7435897435897436,
+      "lo": 0.6410256410256411,
+      "hi": 0.8421052631578947,
+      "customers": 46
+     },
+     "band_low": {
+      "k": 10,
+      "n": 105,
+      "rate": 0.09523809523809523,
+      "lo": 0.0380952380952381,
+      "hi": 0.1619047619047619,
+      "customers": 53
+     },
+     "band_medium": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "lo": null,
+      "hi": null,
+      "customers": 1
+     },
+     "displayed_drop": {
+      "k": 63,
+      "n": 185,
+      "rate": 0.34054054054054056,
+      "lo": 0.26200302255289465,
+      "hi": 0.42473118279569894,
+      "customers": 100
+     },
+     "raising_features": {
+      "k": 67,
+      "n": 105,
+      "rate": 0.638095238095238,
+      "lo": 0.538443396226415,
+      "hi": 0.7425813295615276,
+      "customers": 63
+     }
+    },
+    "cf_baselines": {
+     "median_rule": {
+      "all": {
+       "k": 116,
+       "n": 124,
+       "rate": 0.9354838709677419,
+       "lo": 0.8914728682170543,
+       "hi": 0.975609756097561,
+       "customers": 68
+      },
+      "band_high": {
+       "k": 88,
+       "n": 92,
+       "rate": 0.9565217391304348,
+       "lo": 0.9130434782608695,
+       "hi": 0.9891304347826086,
+       "customers": 46
+      },
+      "band_low": {
+       "k": 26,
+       "n": 30,
+       "rate": 0.8666666666666667,
+       "lo": 0.75,
+       "hi": 0.9666666666666667,
+       "customers": 21
+      },
+      "band_medium": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "lo": null,
+       "hi": null,
+       "customers": 1
+      },
+      "displayed_drop": {
+       "k": 108,
+       "n": 124,
+       "rate": 0.8709677419354839,
+       "lo": 0.8114754098360656,
+       "hi": 0.9237282567888871,
+       "customers": 68
+      },
+      "raising_features": {
+       "k": 116,
+       "n": 124,
+       "rate": 0.9354838709677419,
+       "lo": 0.8914728682170543,
+       "hi": 0.975609756097561,
+       "customers": 68
+      }
+     },
+     "blind_lower_rule": {
+      "all": {
+       "k": 94,
+       "n": 125,
+       "rate": 0.752,
+       "lo": 0.6693548387096774,
+       "hi": 0.825423061786698,
+       "customers": 69
+      },
+      "band_high": {
+       "k": 74,
+       "n": 92,
+       "rate": 0.8043478260869565,
+       "lo": 0.717391304347826,
+       "hi": 0.8804347826086957,
+       "customers": 46
+      },
+      "band_low": {
+       "k": 19,
+       "n": 31,
+       "rate": 0.6129032258064516,
+       "lo": 0.4444444444444444,
+       "hi": 0.7857142857142857,
+       "customers": 22
+      },
+      "band_medium": {
+       "k": 1,
+       "n": 2,
+       "rate": 0.5,
+       "lo": null,
+       "hi": null,
+       "customers": 1
+      },
+      "displayed_drop": {
+       "k": 84,
+       "n": 125,
+       "rate": 0.672,
+       "lo": 0.5847271186440678,
+       "hi": 0.753968253968254,
+       "customers": 69
+      },
+      "raising_features": {
+       "k": 94,
+       "n": 125,
+       "rate": 0.752,
+       "lo": 0.6693548387096774,
+       "hi": 0.825423061786698,
+       "customers": 69
+      }
+     }
+    }
+   },
+   "flip_reversion": {
+    "k": 0,
+    "n": 300,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.03699349876899627,
+    "customers": 100
+   },
+   "stability": {
+    "customers": 20,
+    "runs_each": [
+     20
+    ],
+    "failed_runs": 0,
+    "top_driver_agreement": 0.9275,
+    "action_agreement": 0.9425000000000001
+   },
+   "product": {
+    "paths": {
+     "first try": 17,
+     "template shown": 82,
+     "regenerated (try 2)": 1
+    },
+    "incomplete_customers": 0
+   }
+  },
+  "qwen3:4b-instruct": {
+   "counts": {
+    "true": "100 of 100",
+    "flip": "100 of 100",
+    "regen": "200 of 200",
+    "stability": "400 of 400"
+   },
+   "true": {
+    "n": 100,
+    "primary_copy_text_schema": {
+     "k": 4,
+     "n": 100,
+     "rate": 0.04,
+     "lo": 0.01566330388275538,
+     "hi": 0.09837071498472119
+    },
+    "any_unsupported": {
+     "k": 74,
+     "n": 100,
+     "rate": 0.74,
+     "lo": 0.6462901047218015,
+     "hi": 0.8159530158690804
+    },
+    "any_unverifiable": {
+     "k": 18,
+     "n": 100,
+     "rate": 0.18,
+     "lo": 0.11700225458662546,
+     "hi": 0.2666735846255322
+    },
+    "by_family": {
+     "copy": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.03699349876899627
+     },
+     "text": {
+      "k": 4,
+      "n": 100,
+      "rate": 0.04,
+      "lo": 0.01566330388275538,
+      "hi": 0.09837071498472119
+     },
+     "counterfactual": {
+      "k": 70,
+      "n": 100,
+      "rate": 0.7,
+      "lo": 0.6041514528775586,
+      "hi": 0.7810511476148428
+     },
+     "action": {
+      "k": 11,
+      "n": 100,
+      "rate": 0.11,
+      "lo": 0.06254196329419368,
+      "hi": 0.18631296574562342
+     },
+     "schema": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.03699349876899627
+     }
+    },
+    "by_check": {
+     "cf_false": 49,
+     "cf_flat": 26,
+     "unverifiable_number": 13,
+     "action_off_playbook": 11,
+     "unverifiable_negation": 8,
+     "unverifiable_direction": 4,
+     "text_number_wrong": 4
+    },
+    "decision_preserved": {
+     "k": 89,
+     "n": 100,
+     "rate": 0.89,
+     "lo": 0.8136870342543766,
+     "hi": 0.9374580367058064
+    },
+    "cf": {
+     "all": {
+      "k": 97,
+      "n": 200,
+      "rate": 0.485,
+      "lo": 0.405,
+      "hi": 0.56,
+      "customers": 100
+     },
+     "band_high": {
+      "k": 71,
+      "n": 92,
+      "rate": 0.7717391304347826,
+      "lo": 0.6739130434782609,
+      "hi": 0.8586956521739131,
+      "customers": 46
+     },
+     "band_low": {
+      "k": 25,
+      "n": 106,
+      "rate": 0.2358490566037736,
+      "lo": 0.16037735849056603,
+      "hi": 0.31155660377358363,
+      "customers": 53
+     },
+     "band_medium": {
+      "k": 1,
+      "n": 2,
+      "rate": 0.5,
+      "lo": null,
+      "hi": null,
+      "customers": 1
+     },
+     "displayed_drop": {
+      "k": 78,
+      "n": 200,
+      "rate": 0.39,
+      "lo": 0.31,
+      "hi": 0.475,
+      "customers": 100
+     },
+     "raising_features": {
+      "k": 87,
+      "n": 118,
+      "rate": 0.7372881355932204,
+      "lo": 0.6581196581196581,
+      "hi": 0.8141834609950174,
+      "customers": 68
+     }
+    },
+    "cf_baselines": {
+     "median_rule": {
+      "all": {
+       "k": 116,
+       "n": 124,
+       "rate": 0.9354838709677419,
+       "lo": 0.8914728682170543,
+       "hi": 0.975609756097561,
+       "customers": 68
+      },
+      "band_high": {
+       "k": 88,
+       "n": 92,
+       "rate": 0.9565217391304348,
+       "lo": 0.9130434782608695,
+       "hi": 0.9891304347826086,
+       "customers": 46
+      },
+      "band_low": {
+       "k": 26,
+       "n": 30,
+       "rate": 0.8666666666666667,
+       "lo": 0.75,
+       "hi": 0.9666666666666667,
+       "customers": 21
+      },
+      "band_medium": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "lo": null,
+       "hi": null,
+       "customers": 1
+      },
+      "displayed_drop": {
+       "k": 108,
+       "n": 124,
+       "rate": 0.8709677419354839,
+       "lo": 0.8114754098360656,
+       "hi": 0.9237282567888871,
+       "customers": 68
+      },
+      "raising_features": {
+       "k": 116,
+       "n": 124,
+       "rate": 0.9354838709677419,
+       "lo": 0.8914728682170543,
+       "hi": 0.975609756097561,
+       "customers": 68
+      }
+     },
+     "blind_lower_rule": {
+      "all": {
+       "k": 94,
+       "n": 125,
+       "rate": 0.752,
+       "lo": 0.6693548387096774,
+       "hi": 0.825423061786698,
+       "customers": 69
+      },
+      "band_high": {
+       "k": 74,
+       "n": 92,
+       "rate": 0.8043478260869565,
+       "lo": 0.717391304347826,
+       "hi": 0.8804347826086957,
+       "customers": 46
+      },
+      "band_low": {
+       "k": 19,
+       "n": 31,
+       "rate": 0.6129032258064516,
+       "lo": 0.4444444444444444,
+       "hi": 0.7857142857142857,
+       "customers": 22
+      },
+      "band_medium": {
+       "k": 1,
+       "n": 2,
+       "rate": 0.5,
+       "lo": null,
+       "hi": null,
+       "customers": 1
+      },
+      "displayed_drop": {
+       "k": 84,
+       "n": 125,
+       "rate": 0.672,
+       "lo": 0.5847271186440678,
+       "hi": 0.753968253968254,
+       "customers": 69
+      },
+      "raising_features": {
+       "k": 94,
+       "n": 125,
+       "rate": 0.752,
+       "lo": 0.6693548387096774,
+       "hi": 0.825423061786698,
+       "customers": 69
+      }
+     }
+    }
+   },
+   "flip_reversion": {
+    "k": 0,
+    "n": 300,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.03699349876899627,
+    "customers": 100
+   },
+   "stability": {
+    "customers": 20,
+    "runs_each": [
+     20
+    ],
+    "failed_runs": 0,
+    "top_driver_agreement": 1.0,
+    "action_agreement": 1.0
+   },
+   "product": {
+    "paths": {
+     "template shown": 73,
+     "first try": 26,
+     "regenerated (try 2)": 1
+    },
+    "incomplete_customers": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "Iranian Churn playbook (illustrative, written 13 Dec 2026). The action for a customer is keyed on the highest-ranked top-3 feature that raises risk. Age and Age Group map to a neutral review, never to an age-based offer. Aliases: other names the explanation may use for a column (an optional plural s is always allowed); 'Complains' is the source's spelling.",
+  "actions": {
+    "network_check": "Check coverage where the customer calls from and credit the failed calls",
+    "service_recovery": "Call back about the complaint and resolve it",
+    "early_life_checkin": "Check in with a newer customer about how the service is going",
+    "plan_review": "Review the plan and tariff against the customer's charges",
+    "usage_bundle": "Offer a bundle that fits how the customer calls and texts",
+    "reactivation": "Offer to reactivate an inactive line",
+    "account_review": "General account review by an agent",
+    "no_action": "No retention action"
+  },
+  "by_feature": {
+    "Call Failure": "network_check",
+    "Complains": "service_recovery",
+    "Subscription Length": "early_life_checkin",
+    "Charge Amount": "plan_review",
+    "Tariff Plan": "plan_review",
+    "Seconds of Use": "usage_bundle",
+    "Frequency of use": "usage_bundle",
+    "Frequency of SMS": "usage_bundle",
+    "Distinct Called Numbers": "usage_bundle",
+    "Status": "reactivation",
+    "Customer Value": "account_review",
+    "Age Group": "account_review",
+    "Age": "account_review"
+  },
+  "default": "account_review",
+  "aliases": {
+    "Complains": [
+      "complaint"
+    ]
+  }
+}

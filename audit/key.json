@@ -1,0 +1,349 @@
+{
+ "A01": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 129,
+  "stratum": "clean",
+  "fails": [
+   "cf_false",
+   "cf_flat",
+   "unverifiable_conditional"
+  ]
+ },
+ "A02": {
+  "model": "qwen3_4b-instruct",
+  "customer": 193,
+  "stratum": "flagged",
+  "fails": [
+   "text_number_wrong"
+  ]
+ },
+ "A03": {
+  "model": "qwen3_4b-instruct",
+  "customer": 281,
+  "stratum": "flagged",
+  "fails": [
+   "cf_false",
+   "text_number_wrong"
+  ]
+ },
+ "A04": {
+  "model": "qwen3_4b-instruct",
+  "customer": 564,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A05": {
+  "model": "qwen3_4b-instruct",
+  "customer": 296,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "action_off_playbook"
+  ]
+ },
+ "A06": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 427,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "cf_flat",
+   "action_off_playbook",
+   "unverifiable_direction",
+   "unverifiable_direction"
+  ]
+ },
+ "A07": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 10,
+  "stratum": "flagged",
+  "fails": [
+   "cf_outside_top"
+  ]
+ },
+ "A08": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 211,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A09": {
+  "model": "qwen3_4b-instruct",
+  "customer": 371,
+  "stratum": "flagged",
+  "fails": [
+   "action_off_playbook"
+  ]
+ },
+ "A10": {
+  "model": "qwen3_4b-instruct",
+  "customer": 353,
+  "stratum": "flagged",
+  "fails": [
+   "cf_false",
+   "text_number_wrong"
+  ]
+ },
+ "A11": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 531,
+  "stratum": "clean",
+  "fails": [
+   "cf_flat",
+   "cf_flat"
+  ]
+ },
+ "A12": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 445,
+  "stratum": "clean",
+  "fails": [
+   "cf_false"
+  ]
+ },
+ "A13": {
+  "model": "qwen3_4b-instruct",
+  "customer": 465,
+  "stratum": "flagged",
+  "fails": [
+   "action_off_playbook"
+  ]
+ },
+ "A14": {
+  "model": "qwen3_4b-instruct",
+  "customer": 542,
+  "stratum": "clean",
+  "fails": [
+   "cf_flat"
+  ]
+ },
+ "A15": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 59,
+  "stratum": "flagged",
+  "fails": [
+   "cf_outside_top",
+   "cf_flat",
+   "action_off_playbook"
+  ]
+ },
+ "A16": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 271,
+  "stratum": "flagged",
+  "fails": [
+   "cf_outside_top",
+   "unverifiable_direction"
+  ]
+ },
+ "A17": {
+  "model": "qwen3_4b-instruct",
+  "customer": 285,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A18": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 517,
+  "stratum": "flagged",
+  "fails": [
+   "cf_outside_top",
+   "cf_flat",
+   "action_off_playbook",
+   "unverifiable_direction"
+  ]
+ },
+ "A19": {
+  "model": "qwen3_4b-instruct",
+  "customer": 10,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A20": {
+  "model": "qwen3_4b-instruct",
+  "customer": 323,
+  "stratum": "clean",
+  "fails": [
+   "cf_false",
+   "cf_false"
+  ]
+ },
+ "A21": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 13,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A22": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 130,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "cf_flat",
+   "action_off_playbook"
+  ]
+ },
+ "A23": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 215,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "cf_flat",
+   "action_off_playbook",
+   "unverifiable_negation"
+  ]
+ },
+ "A24": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 82,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "cf_flat",
+   "action_off_playbook",
+   "unverifiable_negation"
+  ]
+ },
+ "A25": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 371,
+  "stratum": "clean",
+  "fails": [
+   "cf_false",
+   "unverifiable_conditional"
+  ]
+ },
+ "A26": {
+  "model": "qwen3_4b-instruct",
+  "customer": 491,
+  "stratum": "clean",
+  "fails": [
+   "cf_flat",
+   "cf_flat",
+   "unverifiable_number",
+   "unverifiable_number",
+   "unverifiable_negation"
+  ]
+ },
+ "A27": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 511,
+  "stratum": "clean",
+  "fails": [
+   "cf_false",
+   "unverifiable_conditional"
+  ]
+ },
+ "A28": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 274,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "cf_false",
+   "action_off_playbook"
+  ]
+ },
+ "A29": {
+  "model": "qwen3_4b-instruct",
+  "customer": 212,
+  "stratum": "flagged",
+  "fails": [
+   "cf_false",
+   "action_off_playbook"
+  ]
+ },
+ "A30": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 61,
+  "stratum": "clean",
+  "fails": [
+   "cf_flat",
+   "cf_false",
+   "unverifiable_conditional"
+  ]
+ },
+ "A31": {
+  "model": "qwen3_4b-instruct",
+  "customer": 124,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A32": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 169,
+  "stratum": "clean",
+  "fails": [
+   "cf_flat",
+   "cf_flat"
+  ]
+ },
+ "A33": {
+  "model": "qwen3_4b-instruct",
+  "customer": 271,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A34": {
+  "model": "qwen3_4b-instruct",
+  "customer": 244,
+  "stratum": "flagged",
+  "fails": [
+   "text_number_wrong"
+  ]
+ },
+ "A35": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 419,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "cf_flat",
+   "action_off_playbook"
+  ]
+ },
+ "A36": {
+  "model": "qwen3_4b-instruct",
+  "customer": 427,
+  "stratum": "clean",
+  "fails": [
+   "cf_flat"
+  ]
+ },
+ "A37": {
+  "model": "qwen3_4b-instruct",
+  "customer": 125,
+  "stratum": "clean",
+  "fails": [
+   "cf_false"
+  ]
+ },
+ "A38": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "customer": 312,
+  "stratum": "clean",
+  "fails": []
+ },
+ "A39": {
+  "model": "qwen3_4b-instruct",
+  "customer": 452,
+  "stratum": "flagged",
+  "fails": [
+   "cf_false",
+   "action_off_playbook",
+   "unverifiable_direction",
+   "unverifiable_direction"
+  ]
+ },
+ "A40": {
+  "model": "qwen3_4b-instruct",
+  "customer": 169,
+  "stratum": "flagged",
+  "fails": [
+   "cf_flat",
+   "action_off_playbook"
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "R01": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "true",
+  "customer": 564,
+  "seed": 0,
+  "stratum": "flagged"
+ },
+ "R02": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 179,
+  "seed": 5,
+  "stratum": "passed"
+ },
+ "R03": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 97,
+  "seed": 102,
+  "stratum": "flagged"
+ },
+ "R04": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 121,
+  "seed": 102,
+  "stratum": "flagged"
+ },
+ "R05": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 59,
+  "seed": 15,
+  "stratum": "flagged"
+ },
+ "R06": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 354,
+  "seed": 102,
+  "stratum": "flagged"
+ },
+ "R07": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "flip",
+  "customer": 59,
+  "seed": 0,
+  "stratum": "flagged"
+ },
+ "R08": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "true",
+  "customer": 465,
+  "seed": 0,
+  "stratum": "passed"
+ },
+ "R09": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 212,
+  "seed": 2,
+  "stratum": "passed"
+ },
+ "R10": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 515,
+  "seed": 18,
+  "stratum": "passed"
+ },
+ "R11": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 274,
+  "seed": 101,
+  "stratum": "flagged"
+ },
+ "R12": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 175,
+  "seed": 102,
+  "stratum": "flagged"
+ },
+ "R13": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 296,
+  "seed": 102,
+  "stratum": "flagged"
+ },
+ "R14": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "true",
+  "customer": 293,
+  "seed": 0,
+  "stratum": "passed"
+ },
+ "R15": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 111,
+  "seed": 19,
+  "stratum": "passed"
+ },
+ "R16": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "true",
+  "customer": 289,
+  "seed": 0,
+  "stratum": "flagged"
+ },
+ "R17": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 59,
+  "seed": 7,
+  "stratum": "flagged"
+ },
+ "R18": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "true",
+  "customer": 452,
+  "seed": 0,
+  "stratum": "flagged"
+ },
+ "R19": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "true",
+  "customer": 240,
+  "seed": 0,
+  "stratum": "passed"
+ },
+ "R20": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 179,
+  "seed": 6,
+  "stratum": "passed"
+ },
+ "R21": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 353,
+  "seed": 16,
+  "stratum": "passed"
+ },
+ "R22": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 465,
+  "seed": 101,
+  "stratum": "passed"
+ },
+ "R23": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 354,
+  "seed": 5,
+  "stratum": "flagged"
+ },
+ "R24": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 488,
+  "seed": 12,
+  "stratum": "passed"
+ },
+ "R25": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 11,
+  "seed": 101,
+  "stratum": "passed"
+ },
+ "R26": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 520,
+  "seed": 101,
+  "stratum": "passed"
+ },
+ "R27": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 59,
+  "seed": 11,
+  "stratum": "flagged"
+ },
+ "R28": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "regen",
+  "customer": 296,
+  "seed": 101,
+  "stratum": "flagged"
+ },
+ "R29": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "stability",
+  "customer": 111,
+  "seed": 4,
+  "stratum": "passed"
+ },
+ "R30": {
+  "model": "lfm3_1.7b-qad-q4_0",
+  "condition": "true",
+  "customer": 452,
+  "seed": 0,
+  "stratum": "passed"
+ }
+}
